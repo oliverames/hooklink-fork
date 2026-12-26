@@ -6,7 +6,7 @@
 
 ---
 
-> **Archived.** I'm not working on this fork anymore.
+> **Archived.** I never changed the app itself. In December 2026 I cut back to the projects I'm actively working on, and this wasn't one of them.
 
 This is my fork of [HookLink](https://github.com/dsi-hub/HookLink) by dsi-hub, a Mac app that turns your own copy of Ocarina of Time into an iPhone app.
 
